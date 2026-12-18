@@ -1,0 +1,243 @@
+/*اعدادات عام 1.ه*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:white;
+    color: black;
+    line-height: 1.7;
+
+}
+/*2. راس الصفحة */
+header{
+    background-color: #0f172a;
+    color: white;
+    padding:25px 20px ;
+    text-align: center;
+}
+header h1{
+    color: white;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+/*3. شريط التنقل */
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+nav a{
+    color:black;
+    text-decoration: none;
+    padding: 9px 5px ;
+    border-radius:6px;
+    transition: 0.3s;
+}
+nav a:hover{
+    background-color:green;
+    color: whitesmoke;
+}
+
+/*4. المحتوى الرئيسي */
+main{
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+section{
+    background-color: white;
+    padding: 25px;
+    margin-bottom :25px;
+    border-radius: 10px;
+    box-shadow: 0 3px rgba(0,0, 0, 0.06);
+}
+h2{
+    color:#1e3a8a;
+    font-size: 24px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8f9294;
+    padding-bottom: 8px;
+}
+h3{
+    color: #1d4ed8;
+    font-size: 20px; 
+    margin-bottom: 10px; 
+}
+
+/*5. الفقرات */
+p{
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/*6. الروابط داخل  المحتوى */
+
+main a{
+    color: #4625eb; 
+    text-decoration: none;
+}
+main a:hover {
+    color: #af1e1e; 
+    text-decoration: underline;
+}
+
+/*7. القوائم  */
+ul,ol{
+    padding: left 30px; ;
+    margin-bottom: 15px; 
+}
+li{
+    margin-bottom: 8px;
+}
+
+/*8. بطاقات المشاريع */
+article{
+    background-color: #f8fafc; 
+    border: 1px solid #e2e8f0;
+    padding: 20px; 
+    margin-bottom: 18px; 
+    border-radius: 8px; 
+}
+article h3{
+    color: #1e40af; 
+}
+
+/*9. النماذج */
+
+form{
+    width: 100%;
+}
+
+fieldset{
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend{
+    color: #1e40af;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label{
+    display: inline-block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+input,select,textarea{
+    width: 100px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #5c7492;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline: none;
+    border-color:#2563eb ;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+input[type="checkbox"]{
+    width: auto;
+    margin-right: 8px;
+}
+textarea{
+    resize: vertical;
+}
+
+/*10. BUTTONS - الازرار */
+
+button{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 22px ;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #1e40af;
+}
+
+button[type="reset"]{
+    background-color: #64748b;
+}
+
+button[type="reset"]:hover{
+    background-color: #475569;
+}
+
+/* 11. FOOTER - تذييل الصفحة */
+
+footer{
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p{
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE DESTGN - تصميم الهاتف  */
+
+@media(max-width : 768px){
+    header h1 {
+        font-size: 24px;
+    }
+    main{
+        width: 95%;
+        margin: 20px auto;
+    }
+    section{
+        padding: 18px;
+    }
+    nav{
+        gap: 5px;
+    }
+    nav a{
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+    button{
+        margin-bottom: 8px;
+    }
+}
+@media(max-width:480){
+    header h1{
+        font-size: 21px;
+    }
+    h2{
+        font-size: 20px;
+    }
+    fieldset{
+        padding: 12px;
+    }
+    button{
+        width: 100%;
+        margin: 5px;
+    }
+}

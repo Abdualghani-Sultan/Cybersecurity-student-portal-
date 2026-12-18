@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>registration |  Cybersecurity Portal</title>
+</head>
+<body>
+    <header>
+        <h1>Student Registration</h1>
+    </header>
+    <nav> 
+            <a href="index.html">Home</a><br>
+            <a href="about.html">About Me</a><br>
+            <a href="skills.html">Skills</a><br>
+            <a href="projects.html">Explore My projects</a><br>
+            <a href="contact.html">Contact</a><br>
+            <a href="registration.html">registration</a>
+        </nav>
+    <main>
+        <section>
+            <h2>Create Your Account</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="fullname">Fullname:</label>
+                    <input type="text" id="fullname" required><br><br>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required><br><br>
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"><br><br>
+                </fieldset>
+                <fieldset>
+                    <legend>Study Information</legend>
+                    <label for="level">Study Level:</label>
+                    <select name="level" id="level">
+                        <option value="">Select Level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select><br><br>
+                    <p>Areas of Interest:</p>
+                    <input type="checkbox" id="network" name="interest" value="network">
+                    <label for="network">Network Security</label><br>
+                    <input type="checkbox" id="web" name="interest" value="web">
+                    <label for="web">Web Development</label><br>
+                    <input type="checkbox" id="crypto" name="interest" value="crypto">
+                    <label for="crypto">Cryptography</label><br><br>
+                    <label for="message">Additional Information:</label><br>
+                    <textarea name="message" id="message" rows="4" cols="35"></textarea>
+                </fieldset><br>
+                <button type="submit">Register</button>
+                <button type="reset">Clear</button>
+            </form>
+        </section>
+    </main>
+    <footer>&copy;2026 Cybersecurity Student Portal</footer>
+</body>
+</html>
